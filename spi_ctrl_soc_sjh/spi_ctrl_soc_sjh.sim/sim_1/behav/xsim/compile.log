@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/pog12/Documents/school/520/Design_Project_SPI/Design-Project-SPI-part2/tb_spi_controller_v1_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_spi_controller_v1_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/pog12/Documents/school/520/Design_Project_SPI/Design-Project-SPI-part2/spi_ctrl_soc_sjh/spi_ctrl_soc_sjh.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

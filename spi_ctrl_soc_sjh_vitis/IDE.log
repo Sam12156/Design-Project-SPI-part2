@@ -1,0 +1,168 @@
+11:38:55 DEBUG : Logs will be stored at 'C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/IDE.log'.
+11:39:01 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\Users\pog12\Documents\school\520\Design-Project-SPI-part2\spi_ctrl_soc_sjh_vitis\temp_xsdb_launch_script.tcl
+11:39:01 INFO  : Registering command handlers for Vitis TCF services
+11:39:01 INFO  : Platform repository initialization has completed.
+11:39:04 INFO  : XSCT server has started successfully.
+11:39:04 INFO  : Successfully done setting XSCT server connection channel  
+11:39:04 INFO  : plnx-install-location is set to ''
+11:39:04 INFO  : Successfully done setting workspace for the tool. 
+11:39:04 INFO  : Successfully done query RDI_DATADIR 
+11:40:02 INFO  : Result from executing command 'getProjects': spi_ctrl_soc_plat
+11:40:02 INFO  : Result from executing command 'getPlatforms': xilinx_zcu102_base_202310_1|C:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_202310_1/xilinx_zcu102_base_202310_1.xpfm;xilinx_zcu102_base_dfx_202310_1|C:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_dfx_202310_1/xilinx_zcu102_base_dfx_202310_1.xpfm;xilinx_zcu104_base_202310_1|C:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu104_base_202310_1/xilinx_zcu104_base_202310_1.xpfm
+11:40:29 ERROR : (XSDB Server)rm: cannot lstat `*.o': Invalid argument
+
+11:40:29 ERROR : (XSDB Server)make: *** [Makefile:42: clean] Error 1
+
+11:43:07 INFO  : Result from executing command 'getProjects': spi_ctrl_soc_plat
+11:43:07 INFO  : Result from executing command 'getPlatforms': spi_ctrl_soc_plat|C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_plat/export/spi_ctrl_soc_plat/spi_ctrl_soc_plat.xpfm;xilinx_zcu102_base_202310_1|C:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_202310_1/xilinx_zcu102_base_202310_1.xpfm;xilinx_zcu102_base_dfx_202310_1|C:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_dfx_202310_1/xilinx_zcu102_base_dfx_202310_1.xpfm;xilinx_zcu104_base_202310_1|C:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu104_base_202310_1/xilinx_zcu104_base_202310_1.xpfm
+11:43:22 INFO  : Checking for BSP changes to sync application flags for project 'spi_ctrl_soc_app'...
+11:43:22 INFO  : Updating application flags with new BSP settings...
+11:43:22 INFO  : Successfully updated application flags for project spi_ctrl_soc_app.
+11:44:05 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:44:06 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AACA' is selected.
+11:44:06 INFO  : 'jtag frequency' command is executed.
+11:44:06 INFO  : Context for 'APU' is selected.
+11:44:06 INFO  : System reset is completed.
+11:44:09 INFO  : 'after 3000' command is executed.
+11:44:09 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AACA" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AACA-13722093-0"}' command is executed.
+11:44:10 INFO  : Device configured successfully with "C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/_ide/bitstream/spi_ctrl_soc_wrapper.bit"
+11:44:10 INFO  : Context for 'APU' is selected.
+11:44:10 INFO  : Hardware design and registers information is loaded from 'C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_plat/export/spi_ctrl_soc_plat/hw/spi_ctrl_soc_wrapper.xsa'.
+11:44:10 INFO  : 'configparams force-mem-access 1' command is executed.
+11:44:10 INFO  : Context for 'APU' is selected.
+11:44:10 INFO  : Sourcing of 'C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/_ide/psinit/ps7_init.tcl' is done.
+11:44:10 INFO  : 'ps7_init' command is executed.
+11:44:10 INFO  : 'ps7_post_config' command is executed.
+11:44:10 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:44:11 INFO  : The application 'C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/Debug/spi_ctrl_soc_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+11:44:11 INFO  : 'configparams force-mem-access 0' command is executed.
+11:44:11 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AACA" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AACA-13722093-0"}
+fpga -file C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/_ide/bitstream/spi_ctrl_soc_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_plat/export/spi_ctrl_soc_plat/hw/spi_ctrl_soc_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/Debug/spi_ctrl_soc_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+11:44:11 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:44:11 INFO  : 'con' command is executed.
+11:44:11 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+11:44:11 INFO  : Launch script is exported to file 'C:\Users\pog12\Documents\school\520\Design-Project-SPI-part2\spi_ctrl_soc_sjh_vitis\spi_ctrl_soc_app_system\_ide\scripts\debugger_spi_ctrl_soc_app-default.tcl'
+11:59:11 INFO  : Checking for BSP changes to sync application flags for project 'spi_ctrl_soc_app'...
+11:59:41 INFO  : Disconnected from the channel tcfchan#2.
+11:59:42 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:59:42 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AACA' is selected.
+11:59:42 INFO  : 'jtag frequency' command is executed.
+11:59:42 INFO  : Context for 'APU' is selected.
+11:59:42 INFO  : System reset is completed.
+11:59:45 INFO  : 'after 3000' command is executed.
+11:59:45 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AACA" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AACA-13722093-0"}' command is executed.
+11:59:46 INFO  : Device configured successfully with "C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/_ide/bitstream/spi_ctrl_soc_wrapper.bit"
+11:59:46 INFO  : Context for 'APU' is selected.
+11:59:46 INFO  : Hardware design and registers information is loaded from 'C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_plat/export/spi_ctrl_soc_plat/hw/spi_ctrl_soc_wrapper.xsa'.
+11:59:46 INFO  : 'configparams force-mem-access 1' command is executed.
+11:59:46 INFO  : Context for 'APU' is selected.
+11:59:46 INFO  : Sourcing of 'C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/_ide/psinit/ps7_init.tcl' is done.
+11:59:47 INFO  : 'ps7_init' command is executed.
+11:59:47 INFO  : 'ps7_post_config' command is executed.
+11:59:47 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:59:47 INFO  : The application 'C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/Debug/spi_ctrl_soc_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+11:59:47 INFO  : 'configparams force-mem-access 0' command is executed.
+11:59:47 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AACA" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AACA-13722093-0"}
+fpga -file C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/_ide/bitstream/spi_ctrl_soc_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_plat/export/spi_ctrl_soc_plat/hw/spi_ctrl_soc_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/Debug/spi_ctrl_soc_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+11:59:47 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:59:47 INFO  : 'con' command is executed.
+11:59:47 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+11:59:47 INFO  : Launch script is exported to file 'C:\Users\pog12\Documents\school\520\Design-Project-SPI-part2\spi_ctrl_soc_sjh_vitis\spi_ctrl_soc_app_system\_ide\scripts\debugger_spi_ctrl_soc_app-default.tcl'
+12:05:28 INFO  : Disconnected from the channel tcfchan#3.
+12:05:29 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+12:05:29 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AACA' is selected.
+12:05:29 ERROR : port closed
+12:05:29 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+----------------End of Script----------------
+
+12:05:29 ERROR : port closed
+12:05:37 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+12:05:37 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AACA' is selected.
+12:05:37 INFO  : 'jtag frequency' command is executed.
+12:05:37 INFO  : Context for 'APU' is selected.
+12:05:37 INFO  : System reset is completed.
+12:05:40 INFO  : 'after 3000' command is executed.
+12:05:40 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AACA" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AACA-13722093-0"}' command is executed.
+12:05:42 INFO  : Device configured successfully with "C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/_ide/bitstream/spi_ctrl_soc_wrapper.bit"
+12:05:42 INFO  : Context for 'APU' is selected.
+12:05:42 INFO  : Hardware design and registers information is loaded from 'C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_plat/export/spi_ctrl_soc_plat/hw/spi_ctrl_soc_wrapper.xsa'.
+12:05:42 INFO  : 'configparams force-mem-access 1' command is executed.
+12:05:42 INFO  : Context for 'APU' is selected.
+12:05:42 INFO  : Sourcing of 'C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/_ide/psinit/ps7_init.tcl' is done.
+12:05:42 INFO  : 'ps7_init' command is executed.
+12:05:42 INFO  : 'ps7_post_config' command is executed.
+12:05:42 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+12:05:42 INFO  : The application 'C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/Debug/spi_ctrl_soc_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+12:05:42 INFO  : 'configparams force-mem-access 0' command is executed.
+12:05:42 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AACA" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AACA-13722093-0"}
+fpga -file C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/_ide/bitstream/spi_ctrl_soc_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_plat/export/spi_ctrl_soc_plat/hw/spi_ctrl_soc_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/pog12/Documents/school/520/Design-Project-SPI-part2/spi_ctrl_soc_sjh_vitis/spi_ctrl_soc_app/Debug/spi_ctrl_soc_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+12:05:42 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+12:05:42 INFO  : 'con' command is executed.
+12:05:42 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+12:05:42 INFO  : Launch script is exported to file 'C:\Users\pog12\Documents\school\520\Design-Project-SPI-part2\spi_ctrl_soc_sjh_vitis\spi_ctrl_soc_app_system\_ide\scripts\debugger_spi_ctrl_soc_app-default.tcl'
+12:14:46 INFO  : Checking for BSP changes to sync application flags for project 'spi_ctrl_soc_app'...
+12:18:36 INFO  : Disconnected from the channel tcfchan#4.

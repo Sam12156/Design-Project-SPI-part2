@@ -1,0 +1,37 @@
+Time resolution is 1 ps
+==== tb_spi_controller_v1_0 ====
+Test 1: FPGA_REV_REG
+[500000]   FPGA_REV_REG (0x00) = 0x52000006  OK
+Test 2: SPI_CLK_DIV_REG write/read 0x06
+[660000]   SPI_CLK_DIV_REG (0x18) = 0x00000006  OK
+Test 3: start a transfer, BUSY = 1
+[900000]   SPI_STATUS_REG = 0x00000001
+Test 4: wait for BUSY = 0, check SPI_RX_REG = 0x1940
+[5540000]   SPI_RX_REG (0x14) = 0x00001940  OK
+[5620000]   light level = (RX >> 5) & 0xFF = 0x000000ca (202)
+Test 5: SPI_EN = 0 then START does not start a transfer
+Test 6: DONE = 1 on first status read, 0 on second
+[16740000]   1st SPI_STATUS_REG = 0x00000002
+[16820000]   2nd SPI_STATUS_REG = 0x00000000
+[16900000]   SPI_RX_REG (0x14) = 0x00000fe0  OK
+Test 7: START reads back as 0
+[17060000]   SPI_CTRL_REG = 0x00000002
+Test 8: SW_RST clears DONE / RX_DATA, keeps CLK_DIV / SPI_EN
+[21780000]   SW_RST_REG (0x04) = 0x00000000  OK
+[21860000]   SPI_STATUS_REG (0x0c) = 0x00000000  OK
+[21940000]   SPI_RX_REG (0x14) = 0x00000000  OK
+[22020000]   SPI_CLK_DIV_REG (0x18) = 0x00000006  OK
+[22100000]   SPI_CTRL_REG (0x08) = 0x00000002  OK
+[26900000]   SPI_RX_REG after SW_RST (0x14) = 0x00001940  OK
+Test 9: reserved bits read back as 0
+[27540000]   FPGA_REV_REG (0x00) = 0x52000006  OK
+[27620000]   SW_RST_REG (0x04) = 0x00000000  OK
+[27700000]   SPI_CTRL_REG (0x08) = 0x00000002  OK
+[27780000]   SPI_STATUS_REG (0x0c) = 0x00000000  OK
+[27860000]   SPI_TX_REG (0x10) = 0x0000ffff  OK
+[27940000]   SPI_RX_REG (0x14) = 0x00001940  OK
+[28020000]   SPI_CLK_DIV_REG (0x18) = 0x000000ff  OK
+[28100000]   UNUSED 0x1C (0x1c) = 0x00000000  OK
+[28260000]   SW_RST_REG (0x04) = 0x00000000  OK
+==== tb_spi_controller_v1_0 PASSED ====
+$finish called at time : 28460 ns : File "c:/Users/pog12/Documents/school/520/Design_Project_SPI/Design-Project-SPI-part2/ip_repo/spi_controller_1_0/src/tb_spi_controller_v1_0.v" Line 393
